@@ -251,7 +251,6 @@ vendor/lib64/libhdr_tm.so
 
 # Display (HWC)
 vendor/bin/hw/vendor.qti.hardware.display.composer-service
-vendor/lib/libsdmcore.so
 vendor/lib64/libdisplayconfig.qti.so
 vendor/lib64/libdpps.so
 vendor/lib64/libhistogram.so
@@ -560,10 +559,6 @@ vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor
 
 # Iris (Dependencies)
-vendor/lib/libpwirisIoctlWrapper.so
-vendor/lib/libpwirisfeature.so
-vendor/lib/vendor.pixelworks.hardware.display@1.0.so
-vendor/lib/vendor.pixelworks.hardware.feature@1.0.so
 vendor/lib64/libpwirisIoctlWrapper.so
 vendor/lib64/libpwirisfeature.so
 vendor/lib64/libpwirishalwrapper.so
