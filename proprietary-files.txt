@@ -952,8 +952,6 @@ vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
 
 # VPP
-odm/lib/vendor.oplus.hardware.orms@1.0.so
-odm/lib64/vendor.oplus.hardware.orms@1.0.so
 vendor/bin/vppservice
 vendor/etc/configstore/vpp.configstore.xml
 vendor/etc/init/vppservice.rc
